@@ -4,4 +4,6 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  // GitHub Pages project site: https://<user>.github.io/<repo>/
+  base: '/giai-game-shopee/',
 })

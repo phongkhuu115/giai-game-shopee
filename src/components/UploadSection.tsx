@@ -74,7 +74,7 @@ export function UploadSection({ onFile, status, thumbUrl }: Props) {
             type="button"
             className="btn sm ghost"
             onClick={async () => {
-              const res = await fetch('/samples/puzzle.png')
+              const res = await fetch(`${import.meta.env.BASE_URL}samples/puzzle.png`)
               onFile(await res.blob())
             }}
           >
