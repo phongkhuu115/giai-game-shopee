@@ -583,7 +583,7 @@ input[type=file] { display: none }
   margin-right: 4px;
 }
 
-/* steps — stacked vertically for mobile-first reading */
+/* steps — 1 cột trên mobile; desktop dàn ngang (~2 hàng) */
 .filmstrip {
   display: flex;
   flex-direction: column;
@@ -604,8 +604,23 @@ input[type=file] { display: none }
   gap: 8px;
   min-width: 0;
 }
+
 @media (min-width: 720px) {
-  .frame { max-width: 320px; margin-inline: 0 }
+  .filmstrip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 12px;
+  }
+  .frame {
+    max-width: none;
+    margin-inline: 0;
+  }
+}
+
+@media (min-width: 1100px) {
+  .filmstrip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 .frame-head {
