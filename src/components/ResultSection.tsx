@@ -263,11 +263,11 @@ function PlaybackBody({
 
       <div className="legend">
         <span>
-          <i className="sw" style={{ outline: '2px solid var(--new)' }} />
+          <i className="sw sw-new" />
           vừa đặt
         </span>
         <span>
-          <i className="sw" style={{ outline: '2px solid var(--hit)' }} />
+          <i className="sw sw-hit" />
           sắp nổ
         </span>
         <span>
